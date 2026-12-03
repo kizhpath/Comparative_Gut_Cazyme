@@ -1,0 +1,6 @@
+CAZy Family,Primary Activity,Mode-CLR LFC (Padj),Core-CLR LFC (Padj),Log2-TPM LFC (Padj),Bhopal vs. Dutch LFC (Padj),Kerala vs. Dutch LFC (Padj),Kerala vs. Bhopal LFC (Padj)
+GH1,Intracellular β-glucosidase / 6-P-β-glucosidase,-0.92 (2.66e-10),-0.79 (8.30e-08),-0.90 (1.77e-10),-1.05 (6.50e-12),-0.49 (0.038),+0.61 (0.018)
+GH78,α-L-rhamnosidase,-0.68 (9.88e-09),-0.55 (3.21e-05),-0.65 (1.15e-05),-0.84 (1.04e-11),-0.15 (0.493),+0.68 (9.47e-04)
+GH2,β-galactosidase / β-glucosidase,-0.17 (0.137),-0.04 (0.606),-0.14 (0.065),-0.16 (0.163),-0.16 (0.451),-0.02 (0.936)
+GH3,β-glucosidase / β-xylosidase,+0.17 (0.130),+0.31 (4.70e-06),+0.20 (3.61e-05),+0.21 (0.054),+0.08 (0.734),-0.15 (0.513)
+GH106,α-L-rhamnosidase,+0.34 (0.064),+0.47 (0.001),+0.36 (0.022),+0.42 (0.021),+0.12 (0.746),-0.34 (0.301)

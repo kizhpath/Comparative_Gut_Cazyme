@@ -1,0 +1,13 @@
+Profile & Test,Model Term,Df,R2 (%),F-stat,P-value
+"Taxonomic (MetaPhlAn 4, 309 spp.)",Cohort (Indian vs. Dutch),1,9.30%,13.87,0.001***
+"Taxonomic (MetaPhlAn 4, 309 spp.)",log10(Microbial Read Depth),1,0.98%,1.46,0.048*
+"Taxonomic (MetaPhlAn 4, 309 spp.)",Age (years),1,0.89%,1.32,0.090 (NS)
+"Taxonomic (MetaPhlAn 4, 309 spp.)",MetaPhlAn Unclassified (%),1,0.79%,1.17,0.179 (NS)
+"Taxonomic (MetaPhlAn 4, 309 spp.)",Residual (Collinear Shared = 4.27%),125,83.78%,—,—
+Taxonomic Dispersion (betadisper),Cohort Homogeneity,1 / 128,—,14.75,0.001***
+"Functional (CAZyme, 317 families)",Cohort (Indian vs. Dutch),1,9.51%,13.97,0.001***
+"Functional (CAZyme, 317 families)",log10(Microbial Read Depth),1,1.26%,1.85,0.043*
+"Functional (CAZyme, 317 families)",MetaPhlAn Unclassified (%),1,1.03%,1.51,0.109 (NS)
+"Functional (CAZyme, 317 families)",Age (years),1,0.70%,1.03,0.344 (NS)
+"Functional (CAZyme, 317 families)",Residual (Collinear Shared = 2.41%),125,85.09%,—,—
+Functional Dispersion (betadisper),Cohort Homogeneity,1 / 128,—,52.90,0.001***

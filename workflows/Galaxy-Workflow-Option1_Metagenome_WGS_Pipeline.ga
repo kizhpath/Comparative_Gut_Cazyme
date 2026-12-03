@@ -1,0 +1,394 @@
+{
+    "a_galaxy_workflow": "true",
+    "annotation": "",
+    "comments": [],
+    "format-version": "0.1",
+    "name": "Option1_Metagenome_WGS_Pipeline",
+    "report": {
+        "markdown": "\n# Workflow Execution Report\n\n## Workflow Inputs\n```galaxy\ninvocation_inputs()\n```\n\n## Workflow Outputs\n```galaxy\ninvocation_outputs()\n```\n\n## Workflow\n```galaxy\nworkflow_display()\n```\n"
+    },
+    "steps": {
+        "0": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 0,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Raw_Paired_Reads"
+                }
+            ],
+            "label": "Raw_Paired_Reads",
+            "name": "Input dataset collection",
+            "outputs": [],
+            "position": {
+                "left": 0.0,
+                "top": 395.8077360113664
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false, \"tag\": null, \"collection_type\": \"list:paired\", \"fields\": null, \"column_definitions\": null}",
+            "tool_version": null,
+            "type": "data_collection_input",
+            "uuid": "2e49a8bb-1abf-464b-b2db-0ef7efc18ce7",
+            "when": null,
+            "workflow_outputs": []
+        },
+        "1": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 1,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "CAZyDB_dmnd"
+                }
+            ],
+            "label": "CAZyDB_dmnd",
+            "name": "Input dataset",
+            "outputs": [],
+            "position": {
+                "left": 828.2200515614013,
+                "top": 625.4964981903033
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false, \"tag\": null}",
+            "tool_version": null,
+            "type": "data_input",
+            "uuid": "ae651220-9ed0-4f1c-83df-65fb41905fb5",
+            "when": null,
+            "workflow_outputs": []
+        },
+        "2": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy0",
+            "errors": null,
+            "id": 2,
+            "input_connections": {
+                "single_paired|paired_input": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool fastp",
+                    "name": "single_paired"
+                }
+            ],
+            "label": null,
+            "name": "fastp",
+            "outputs": [
+                {
+                    "name": "output_paired_coll",
+                    "type": "input"
+                },
+                {
+                    "name": "report_html",
+                    "type": "html"
+                },
+                {
+                    "name": "report_json",
+                    "type": "json"
+                }
+            ],
+            "position": {
+                "left": 197.19122012616214,
+                "top": 1.7168673823786644
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy0",
+            "tool_shed_repository": {
+                "changeset_revision": "4990e6f1348f",
+                "name": "fastp",
+                "owner": "iuc",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"__input_ext\": \"input\", \"chromInfo\": \"/opt/galaxy/tool-data/shared/ucsc/chrom/?.len\", \"duplicated_reads\": {\"handling_options\": {\"eval_dups\": \"--dont_eval_duplication\", \"__current_case__\": 0}}, \"filter_options\": {\"quality_filtering_options\": {\"disable_quality_filtering\": false, \"qualified_quality_phred\": \"20\", \"unqualified_percent_limit\": null, \"n_base_limit\": null}, \"length_filtering_options\": {\"disable_length_filtering\": false, \"length_required\": \"50\", \"length_limit\": null}, \"low_complexity_filter\": {\"enable_low_complexity_filter\": false, \"complexity_threshold\": null}}, \"output_options\": {\"report_html\": true, \"report_json\": true}, \"overrepresented_sequence_analysis\": {\"overrepresentation_analysis\": false, \"overrepresentation_sampling\": null}, \"read_mod_options\": {\"polyg_tail_trimming\": {\"trimming_select\": \"\", \"__current_case__\": 1, \"poly_g_min_len\": null}, \"polyx_tail_trimming\": {\"polyx_trimming_select\": \"\", \"__current_case__\": 1}, \"umi_processing\": {\"umi\": false, \"umi_loc\": null, \"umi_len\": null, \"umi_prefix\": null}, \"cutting_by_quality_options\": {\"cut_front_select\": {\"cut_front\": \"\", \"__current_case__\": 1}, \"cut_tail_select\": {\"cut_tail\": \"\", \"__current_case__\": 1}, \"cut_right_select\": {\"cut_right\": \"\", \"__current_case__\": 1}}, \"base_correction_options\": {\"correction\": false}}, \"single_paired\": {\"single_paired_selector\": \"paired_collection\", \"__current_case__\": 1, \"paired_input\": {\"__class__\": \"ConnectedValue\"}, \"merge_reads\": {\"merge\": \"\", \"__current_case__\": 1}, \"adapter_trimming_options\": {\"disable_adapter_trimming\": false, \"adapter_sequence1\": null, \"adapter_sequence2\": null, \"detect_adapter_for_pe\": false}, \"global_trimming_options\": {\"trim_front1\": null, \"trim_tail1\": null, \"trim_front2\": null, \"trim_tail2\": null}}, \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
+            "tool_uuid": null,
+            "tool_version": "1.4.0+galaxy0",
+            "type": "tool",
+            "uuid": "893d989c-c299-4f15-bb65-0946be03ddd4",
+            "when": null,
+            "workflow_outputs": [
+                {
+                    "label": "report_json",
+                    "output_name": "report_json",
+                    "uuid": "e2b19bf9-009b-4f6d-9190-e719dc763a91"
+                }
+            ]
+        },
+        "3": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.5.5+galaxy0",
+            "errors": null,
+            "id": 3,
+            "input_connections": {
+                "library|input_1": {
+                    "id": 2,
+                    "output_name": "output_paired_coll"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool Bowtie2",
+                    "name": "library"
+                }
+            ],
+            "label": null,
+            "name": "Bowtie2",
+            "outputs": [
+                {
+                    "name": "output_unaligned_read_pairs",
+                    "type": "input"
+                },
+                {
+                    "name": "output",
+                    "type": "bam"
+                },
+                {
+                    "name": "mapping_stats",
+                    "type": "txt"
+                }
+            ],
+            "position": {
+                "left": 492.91316679577625,
+                "top": 11.809115658566299
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.5.5+galaxy0",
+            "tool_shed_repository": {
+                "changeset_revision": "a470b376503d",
+                "name": "bowtie2",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"__input_ext\": \"input\", \"analysis_type\": {\"analysis_type_selector\": \"simple\", \"__current_case__\": 0, \"presets\": \"--very-sensitive\"}, \"chromInfo\": \"/opt/galaxy/tool-data/shared/ucsc/chrom/?.len\", \"library\": {\"type\": \"paired_collection\", \"__current_case__\": 1, \"input_1\": {\"__class__\": \"ConnectedValue\"}, \"unaligned_file\": true, \"aligned_file\": false, \"paired_options\": {\"paired_options_selector\": \"no\", \"__current_case__\": 1}}, \"reference_genome\": {\"source\": \"indexed\", \"__current_case__\": 0, \"index\": \"hg18\"}, \"rg\": {\"rg_selector\": \"do_not_set\", \"__current_case__\": 3}, \"sam_options\": {\"sam_options_selector\": \"no\", \"__current_case__\": 1}, \"save_mapping_stats\": true, \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
+            "tool_uuid": null,
+            "tool_version": "2.5.5+galaxy0",
+            "type": "tool",
+            "uuid": "453a4462-9072-4ce8-99ab-f6b9a148dc4f",
+            "when": null,
+            "workflow_outputs": [
+                {
+                    "label": "mapping_stats",
+                    "output_name": "mapping_stats",
+                    "uuid": "e515d9e7-0cdd-4c94-9a4d-a9dc43950fb1"
+                }
+            ]
+        },
+        "4": {
+            "annotation": "",
+            "content_id": "__UNZIP_COLLECTION__",
+            "errors": null,
+            "id": 4,
+            "input_connections": {
+                "input": {
+                    "id": 3,
+                    "output_name": "output_unaligned_read_pairs"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "Unzip collection",
+            "outputs": [
+                {
+                    "name": "forward",
+                    "type": "input"
+                },
+                {
+                    "name": "reverse",
+                    "type": "input"
+                }
+            ],
+            "position": {
+                "left": 531.2928054676513,
+                "top": 564.3981201751678
+            },
+            "post_job_actions": {},
+            "tool_id": "__UNZIP_COLLECTION__",
+            "tool_state": "{\"input\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
+            "tool_uuid": null,
+            "tool_version": "1.0.0",
+            "type": "tool",
+            "uuid": "9551a1e2-23a4-48cc-b3e7-282da3e1b11d",
+            "when": null,
+            "workflow_outputs": []
+        },
+        "5": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/metaphlan/metaphlan/4.2.6+galaxy1",
+            "errors": null,
+            "id": 5,
+            "input_connections": {
+                "inputs|in|raw_in|in": {
+                    "id": 3,
+                    "output_name": "output_unaligned_read_pairs"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool MetaPhlAn",
+                    "name": "analysis"
+                }
+            ],
+            "label": null,
+            "name": "MetaPhlAn",
+            "outputs": [
+                {
+                    "name": "output_file",
+                    "type": "tabular"
+                },
+                {
+                    "name": "mapout",
+                    "type": "tabular"
+                },
+                {
+                    "name": "sam_output_file",
+                    "type": "sam"
+                }
+            ],
+            "position": {
+                "left": 953.5609939442138,
+                "top": 0.0
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/metaphlan/metaphlan/4.2.6+galaxy1",
+            "tool_shed_repository": {
+                "changeset_revision": "558456ba633f",
+                "name": "metaphlan",
+                "owner": "iuc",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"analysis\": {\"analysis_type\": {\"t\": \"rel_ab\", \"__current_case__\": 0, \"tax_lev\": {\"tax_lev\": \"a\", \"__current_case__\": 0, \"split_levels\": false}}, \"min_alignment_len\": null, \"organism_profiling\": null, \"stat\": \"tavg_g\", \"stat_q\": \"0.2\", \"perc_nonzero\": \"0.33\", \"ignore_markers\": {\"__class__\": \"RuntimeValue\"}, \"avoid_disqm\": true}, \"inputs\": {\"in\": {\"selector\": \"raw\", \"__current_case__\": 0, \"raw_in\": {\"selector\": \"paired_collection\", \"__current_case__\": 2, \"in\": {\"__class__\": \"ConnectedValue\"}}, \"read_min_len\": \"70\", \"mapping\": {\"bt2_ps\": \"very-sensitive\", \"min_mapq_val\": \"5\"}}, \"db\": {\"db_selector\": \"cached\", \"__current_case__\": 0, \"cached_db\": \"mpa_vJan25_CHOCOPhlAnSGB_202503-11062025\", \"viral_analysis\": {\"profile_vsc\": \"\", \"__current_case__\": 1}}}, \"out\": {\"sample_id_key\": \"SampleID\", \"sample_id\": \"Metaphlan_Analysis\", \"use_group_representative\": false, \"CAMI_format_output\": false, \"skip_unclassified_estimation\": false, \"biom_format_output\": false, \"krona_output\": false}, \"subsample\": {\"selector\": \"no\", \"__current_case__\": 0}, \"test\": \"false\", \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
+            "tool_uuid": null,
+            "tool_version": "4.2.6+galaxy1",
+            "type": "tool",
+            "uuid": "c51029cf-bef0-44f5-a43f-9cfab0b51e23",
+            "when": null,
+            "workflow_outputs": [
+                {
+                    "label": "output_file",
+                    "output_name": "output_file",
+                    "uuid": "59b04077-9f28-478b-b6ce-2c29a0fba4b3"
+                }
+            ]
+        },
+        "6": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/bgruening/diamond/bg_diamond/2.2.8+galaxy0",
+            "errors": null,
+            "id": 6,
+            "input_connections": {
+                "query": {
+                    "id": 4,
+                    "output_name": "forward"
+                },
+                "ref_db_source|reference_database": {
+                    "id": 1,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool Diamond",
+                    "name": "ref_db_source"
+                }
+            ],
+            "label": "Diamond_Step_Forward",
+            "name": "Diamond",
+            "outputs": [
+                {
+                    "name": "blast_tabular",
+                    "type": "tabular"
+                }
+            ],
+            "position": {
+                "left": 889.0849269705587,
+                "top": 292.87902811888216
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/diamond/bg_diamond/2.2.8+galaxy0",
+            "tool_shed_repository": {
+                "changeset_revision": "ad7226fac56d",
+                "name": "diamond",
+                "owner": "bgruening",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"advanced_section\": {\"seed_cut\": null, \"freq_masking\": false, \"soft_masking\": \"0\", \"motif_masking\": \"0\", \"extension_cond\": {\"extension_select\": \"\", \"__current_case__\": 0}, \"iterate\": false, \"algo\": \"0\", \"global_ranking\": null}, \"filter_id\": {\"filter_id_select\": \"id\", \"__current_case__\": 1, \"id\": \"50.0\"}, \"filter_score\": {\"filter_score_select\": \"evalue\", \"__current_case__\": 0, \"evalue\": \"1e-05\"}, \"gapextend\": null, \"gapopen\": null, \"hit_filter\": {\"hit_filter_select\": \"max\", \"__current_case__\": 0, \"max_target_seqs\": \"1\"}, \"masking\": \"tantan\", \"matrix\": \"BLOSUM62\", \"method_cond\": {\"method_select\": \"blastx\", \"__current_case__\": 0, \"query_gencode\": \"1\", \"min_orf\": \"1\", \"query_strand\": \"both\", \"frameshift_cond\": {\"frameshift_select\": \"no\", \"__current_case__\": 1}, \"comp_based_stats\": \"1\"}, \"output_section\": {\"output\": {\"outfmt\": \"6\", \"__current_case__\": 2, \"fields\": [\"qseqid\", \"sseqid\", \"qstart\", \"qend\", \"sstart\", \"send\", \"evalue\", \"bitscore\", \"length\", \"pident\", \"mismatch\", \"gapopen\", \"corrected_bitscore\"], \"header\": \"0\"}, \"output_unal\": null, \"log\": false, \"max_hsps\": null, \"no_reorder\": false}, \"query\": {\"__class__\": \"ConnectedValue\"}, \"query_cover\": \"70.0\", \"ref_db_source\": {\"db_source\": \"history\", \"__current_case__\": 2, \"reference_database\": {\"__class__\": \"ConnectedValue\"}}, \"sens_cond\": {\"sensitivity\": \"--sensitive\", \"__current_case__\": 4, \"block_size\": \"2.0\"}, \"subject_cover\": \"0.0\", \"tax_cond\": {\"tax_select\": \"no\", \"__current_case__\": 0}, \"tax_exclude_cond\": {\"tax_select\": \"no\", \"__current_case__\": 0}, \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
+            "tool_uuid": null,
+            "tool_version": "2.2.8+galaxy0",
+            "type": "tool",
+            "uuid": "7354c56f-aab4-4742-a24a-87aeb7ab1fe5",
+            "when": null,
+            "workflow_outputs": [
+                {
+                    "label": "Diamond_Forward",
+                    "output_name": "blast_tabular",
+                    "uuid": "df0f5ab6-8c61-475f-b8ab-dc3a08ba5152"
+                }
+            ]
+        },
+        "7": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/bgruening/diamond/bg_diamond/2.2.8+galaxy0",
+            "errors": null,
+            "id": 7,
+            "input_connections": {
+                "query": {
+                    "id": 4,
+                    "output_name": "reverse"
+                },
+                "ref_db_source|reference_database": {
+                    "id": 1,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool Diamond",
+                    "name": "ref_db_source"
+                }
+            ],
+            "label": "Diamond_Step_Reverse",
+            "name": "Diamond",
+            "outputs": [
+                {
+                    "name": "blast_tabular",
+                    "type": "tabular"
+                }
+            ],
+            "position": {
+                "left": 1092.126382774571,
+                "top": 798.7491610420292
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/diamond/bg_diamond/2.2.8+galaxy0",
+            "tool_shed_repository": {
+                "changeset_revision": "ad7226fac56d",
+                "name": "diamond",
+                "owner": "bgruening",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"advanced_section\": {\"seed_cut\": null, \"freq_masking\": false, \"soft_masking\": \"0\", \"motif_masking\": \"0\", \"extension_cond\": {\"extension_select\": \"\", \"__current_case__\": 0}, \"iterate\": false, \"algo\": \"0\", \"global_ranking\": null}, \"filter_id\": {\"filter_id_select\": \"id\", \"__current_case__\": 1, \"id\": \"50.0\"}, \"filter_score\": {\"filter_score_select\": \"evalue\", \"__current_case__\": 0, \"evalue\": \"1e-05\"}, \"gapextend\": null, \"gapopen\": null, \"hit_filter\": {\"hit_filter_select\": \"max\", \"__current_case__\": 0, \"max_target_seqs\": \"1\"}, \"masking\": \"tantan\", \"matrix\": \"BLOSUM62\", \"method_cond\": {\"method_select\": \"blastx\", \"__current_case__\": 0, \"query_gencode\": \"1\", \"min_orf\": \"1\", \"query_strand\": \"both\", \"frameshift_cond\": {\"frameshift_select\": \"no\", \"__current_case__\": 1}, \"comp_based_stats\": \"1\"}, \"output_section\": {\"output\": {\"outfmt\": \"6\", \"__current_case__\": 2, \"fields\": [\"qseqid\", \"sseqid\", \"qstart\", \"qend\", \"sstart\", \"send\", \"evalue\", \"bitscore\", \"length\", \"pident\", \"mismatch\", \"gapopen\", \"corrected_bitscore\"], \"header\": \"0\"}, \"output_unal\": null, \"log\": false, \"max_hsps\": null, \"no_reorder\": false}, \"query\": {\"__class__\": \"ConnectedValue\"}, \"query_cover\": \"70.0\", \"ref_db_source\": {\"db_source\": \"history\", \"__current_case__\": 2, \"reference_database\": {\"__class__\": \"ConnectedValue\"}}, \"sens_cond\": {\"sensitivity\": \"--sensitive\", \"__current_case__\": 4, \"block_size\": \"2.0\"}, \"subject_cover\": \"0.0\", \"tax_cond\": {\"tax_select\": \"no\", \"__current_case__\": 0}, \"tax_exclude_cond\": {\"tax_select\": \"no\", \"__current_case__\": 0}, \"__page__\": 0, \"__rerun_remap_job_id__\": null}",
+            "tool_uuid": null,
+            "tool_version": "2.2.8+galaxy0",
+            "type": "tool",
+            "uuid": "e7b79598-ccbd-4f73-b242-e2b0b3e4cf3d",
+            "when": null,
+            "workflow_outputs": [
+                {
+                    "label": "Diamond_Reverse",
+                    "output_name": "blast_tabular",
+                    "uuid": "01ee8b59-9553-4804-8cc8-a38d9ee9e2c1"
+                }
+            ]
+        }
+    },
+    "tags": [],
+    "uuid": "b9f37aed-e6c0-4363-bb13-3aea88e4a360",
+    "version": 0
+}

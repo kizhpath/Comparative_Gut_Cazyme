@@ -1,0 +1,9 @@
+Variable,Indian (Bhopal),Indian (Kerala),Dutch (Pre-Travel),Kruskal-Wallis P
+Sample Size (n),33,32,65,—
+BioProject / DNA Kit / Platform,PRJNA397112 / QIAamp / NextSeq 500,PRJNA397112 / QIAamp / NextSeq 500,PRJNA688274 / QIAamp / NextSeq 500,Matched
+Age (years),26.0 (24.0–30.0),30.0 (25.0–53.0),29.1 (26.9–52.6),0.184
+Raw Paired-End Spots (Millions),5.09 (4.31–6.22),3.66 (2.99–3.97),5.20 (4.87–5.88),4.69e-09
+Post-QC Microbial Reads (Millions),9.24 (7.76–11.17),6.57 (5.37–7.19),10.38 (9.73–11.74),5.17e-12
+Post-Trim Mean Read Length (bp),130.0 (128.0–131.0),136.0 (134.0–138.0),121.0 (118.0–125.0),8.34e-21
+Bowtie2 Host Alignment (%),0.03 (0.01–0.09),0.03 (0.02–0.12),0.00 (0.00–0.00),1.54e-22
+MetaPhlAn 4 Unclassified (%),9.89 (7.79–15.96),13.95 (6.75–22.44),7.90 (4.29–10.63),3.54e-04
