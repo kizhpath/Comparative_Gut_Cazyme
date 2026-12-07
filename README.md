@@ -5,7 +5,7 @@
 **Evaluating Functional Divergence vs. Ecological Functional Redundancy in Gut Glycoside Hydrolase Reservoirs (`PRJNA397112` vs. `PRJNA688274`)**
 
 ## Motivation
-While working in the UK healthcare sector, I noticed how widely Ashwagandha (*Withania somnifera*) is marketed as a supplement. Being native to Kerala, India—where Ayurveda is practiced extensively—I became curious whether baseline differences in gut microbiome composition between Indian and Western European populations might affect the microbial biotransformation and bioavailability of complex botanical glycosides. Recognizing the strict limitations of an *in silico* secondary analysis (namely, that public shotgun DNA datasets quantify baseline gene-family potential rather than validated herb-specific enzymatic kinetics or metabolite turnover), I reframed this study to test a rigorous, falsifiable metagenomic question: whether enterotype divergence drives functional divergence or ecological redundancy in gut glycoside hydrolase reservoirs.
+While working in the UK healthcare sector, I noticed how widely Ashwagandha (*Withania somnifera*) is marketed as a supplement. Being native to Kerala, India—where Ayurveda is practiced extensively—I became curious whether baseline differences in gut microbiome composition between Indian and Western European populations might affect the microbial biotransformation and bioavailability of complex botanical glycosides. Recognizing the strict limitations of an *in silico* secondary analysis, the study was reframed to test whether gut biome divergence drives functional divergence or ecological redundancy in gut glycoside hydrolase reservoirs.
 
 ---
 
